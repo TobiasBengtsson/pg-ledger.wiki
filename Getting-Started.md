@@ -16,7 +16,11 @@ This section introduces you to the basic concepts of pg-ledger; you can find a m
 
 First of all, you are only supposed to use the functions and views defined under the **public** schema to interact with the application (both as a human and as another computer program).
 
-Before we can start to record any **transaction**s we need to define at least one **account** and one **commodity**. We'll start with the account:
+Before we can start to record any **transaction**s we need to define at least one **account** and one **commodity**. 
+
+## Accounts
+
+Execute the following to create your first account(s):
 
 `SELECT public.add_account('Assets:Bank:Current');`
 

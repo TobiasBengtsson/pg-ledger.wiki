@@ -32,4 +32,4 @@ Now it's time to add an account for your house mortgage:
 
 `SELECT public.add_account('Liabilities:Bank:Mortgages');`
 
-This time, three new accounts are created. The reason is that the account _Assets:Bank_ is semantically different from _Liabilities:Bank_. Had you instead opted for the opposite order (_Bank:Assets_ and _Bank:Liabilities_), only one top-level _Bank_ account would have been created.
+This time, three new accounts are created. The reason is that the account _Assets:Bank_ is semantically different from _Liabilities:Bank_. Had you instead opted for the opposite order (_Bank:Assets_ and _Bank:Liabilities_), only one top-level _Bank_ account would have been created. The choice is yours; you can always keep track of Assets and Liabilities using **formulas** if you opt for the second approach (more on formulas later).

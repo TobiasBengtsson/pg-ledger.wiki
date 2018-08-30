@@ -57,11 +57,11 @@ Now that we have some accounts and a commodity we can finally start to enter our
 Let's say you have 100,000 USD on your savings account, 1,000 USD on your current account and a house mortgage of 80,000 USD. However, if we try to enter those initial balances straight away:
 
 `SELECT public.add_transaction(
-	'2018-08-30',
-	'Initial Balances',
-	ROW('Assets:Bank:Current', 1000, 'USD'),
-	ROW('Assets:Bank:Savings', 100000, 'USD'),
-	ROW('Liabilities:Bank:Mortgages', -80000, 'USD')
+  '2018-08-30',
+  'Initial Balances',
+  ROW('Assets:Bank:Current', 1000, 'USD'),
+  ROW('Assets:Bank:Savings', 100000, 'USD'),
+  ROW('Liabilities:Bank:Mortgages', -80000, 'USD')
 );`
 
 we run into an error:
